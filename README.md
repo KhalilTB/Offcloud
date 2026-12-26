@@ -29,3 +29,7 @@ flutter analyze
 flutter test
 flutter run
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
