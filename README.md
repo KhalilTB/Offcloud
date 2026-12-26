@@ -1,6 +1,45 @@
-# Offcloud Mobile Client
+<p align="center">
+  <img src="assets/icon/app_icon.png" alt="Offcloud Mobile Client Icon" width="96" />
+</p>
 
-A Flutter mobile application (Android & iOS) integrating with the [Offcloud REST API](OFFCLOUD_API.md), built using the **Warm Paper Utility** design system.
+<h1 align="center">Offcloud Mobile Client</h1>
+
+<p align="center">
+  A Flutter mobile application (Android &amp; iOS) integrating with the <a href="OFFCLOUD_API.md">Offcloud REST API</a>, built with the <strong>Warm Paper Utility</strong> design system.
+</p>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <strong>Sign In &amp; Device Auth</strong><br />
+      <img src="docs/screenshots/01_sign_in.png" alt="Sign In and OAuth Device Auth screen" width="260" />
+    </td>
+    <td align="center">
+      <strong>Cloud Transfers</strong><br />
+      <img src="docs/screenshots/02_cloud_transfers.png" alt="Cloud Transfers screen" width="260" />
+    </td>
+    <td align="center">
+      <strong>Transfer Explorer</strong><br />
+      <img src="docs/screenshots/03_transfer_explorer.png" alt="Transfer Explorer screen" width="260" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Add Download</strong><br />
+      <img src="docs/screenshots/04_add_download.png" alt="Add Download screen with folder link extraction" width="260" />
+    </td>
+    <td align="center">
+      <strong>Cache Lookup</strong><br />
+      <img src="docs/screenshots/05_cache_lookup.png" alt="Cache Lookup screen" width="260" />
+    </td>
+    <td align="center">
+      <strong>Account &amp; Sites</strong><br />
+      <img src="docs/screenshots/06_account_sites.png" alt="Account and Supported Sites screen" width="260" />
+    </td>
+  </tr>
+</table>
 
 ## Screens & Features
 
