@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:offcloud_client/core/theme/offcloud_colors.dart';
 import 'package:offcloud_client/core/theme/offcloud_typography.dart';
 

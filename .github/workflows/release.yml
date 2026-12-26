@@ -15,7 +15,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Java
         uses: actions/setup-java@v5
@@ -61,7 +61,7 @@ jobs:
 
       - name: Analyze & Test
         run: |
-          flutter analyze --no-fatal-infos
+          flutter analyze
           flutter test
 
       - name: Build signed universal & per-ABI APKs
